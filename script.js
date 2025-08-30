@@ -134,8 +134,6 @@ for (let i = 0; i < formInputs.length; i++) {
   });
 }
 
-
-
 // page navigation variables
 const navigationLinks = document.querySelectorAll("[data-nav-link]");
 const pages = document.querySelectorAll("[data-page]");
@@ -159,21 +157,6 @@ for (let i = 0; i < navigationLinks.length; i++) {
 }
 
 
-// Sweet alert
-// document.getElementById("contactForm").addEventListener("submit", function (e) {
-//   Swal.fire({
-//     icon: 'success',
-//     title: '¡Mensaje enviado!',
-//     text: 'Te responderemos pronto',
-//     confirmButtonText: 'Aceptar'
-//   });
-
-//   setTimeout(() => {
-//     form.reset();
-//   }, 5000);
-// });
-
-
 // Variables del modal
 const confirmationModal = document.getElementById('confirmationModal');
 const contactForm = document.getElementById('contactForm');
@@ -187,8 +170,6 @@ const toggleModal = function () {
 contactForm.addEventListener('submit', function (e) {
 
   toggleModal(); // Mostrar el modal
-
-  //contactForm.reset(); // Limpiar el formulario
 });
 
 // Cerrar modal al hacer clic en la X
